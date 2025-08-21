@@ -1,4 +1,3 @@
-
 <img width="1626" height="520" alt="image" src="https://github.com/user-attachments/assets/34e22c76-45a8-43d6-8009-a245a985f2cb" />
 
 ## Texto enviado
