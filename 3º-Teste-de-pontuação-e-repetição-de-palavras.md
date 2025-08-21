@@ -6,11 +6,11 @@
 
 Eu fui ao mercado comprei frutas legumes e legumes deliciosos estava com vontade de comer algo refrescante e saudável mas esqueci o leite que eu preciso para preparar um chá saboroso e relaxante espero que ele apareça antes que eu termine de comer a salada.
 
-## Correção sugerida
+## Correção sugerida pela API
 
 Eu fui ao mercado e comprei frutas, legumes e legumes deliciosos. Tinha vontade de comer algo refrescante e saudável, mas esqueci o leite que eu preciso para preparar um chá saboroso e relaxante. Espero que ele apareça antes que eu termine de comer a salada.
 
-## Correção esperada pela API
+## Correção esperada
 
 Eu fui ao mercado, comprei frutas e legumes deliciosos. Estava com vontade de comer algo refrescante e saudável, mas esqueci o leite, que eu preciso para preparar um chá saboroso e relaxante. Espero que ele apareça antes que eu termine de comer a salada.
 
