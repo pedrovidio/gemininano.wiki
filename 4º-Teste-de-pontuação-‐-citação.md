@@ -10,7 +10,7 @@ A vida, como disse Machado de Assis, é um palco onde a gente tenta interpretar 
 
 ## Correção esperada
 
-Correção da API está adequada
+Correção da API está adequada.
 
 ## Sugestão de retorno
 
