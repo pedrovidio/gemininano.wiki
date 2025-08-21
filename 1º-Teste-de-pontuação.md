@@ -4,7 +4,7 @@
 
 A Amazônia, um bioma incrivelmente vasto e importante no planeta, abriga a maior floresta tropical contínua do mundo. Lar de inúmeras espécies de plantas, animais e povos indígenas, a região desempenha um papel crucial na regulação do clima global. Infelizmente, a floresta enfrenta ameaças constantes, como o desmatamento e as queimadas, principalmente devido a atividades agrícolas e mineração. Essas ações, além de causar a perda de biodiversidade, comprometem o futuro do planeta, pois a Amazônia é responsável por gerar grande parte do oxigênio que respiramos e influencia o ciclo da água. Proteger a floresta é fundamental para garantir a saúde do mundo e o bem-estar das futuras gerações, mas é necessário um esforço coordenado de todos os países envolvidos.
 
-## Correção sugerida
+## Correção sugerida pela API
 
 A Amazônia, um bioma incrivelmente vasto e importante no planeta, abriga a maior floresta tropical contínua do mundo. Lar de inúmeras espécies de plantas, animais e povos indígenas, a região desempenha um papel crucial na regulação do clima global. Infelizmente, a floresta enfrenta ameaças constantes, como o desmatamento e as queimadas, principalmente devido a atividades agrícolas e mineração. Essas ações, além de causar a perda de biodiversidade, comprometem o futuro do planeta, pois a Amazônia é responsável por gerar grande parte do oxigênio que respiramos e influencia o ciclo da água. Proteger a floresta é fundamental para garantir a saúde do mundo e o bem-estar das futuras gerações, mas é necessário um esforço coordenado de todos os países envolvidos.
 
