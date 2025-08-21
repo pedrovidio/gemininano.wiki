@@ -5,7 +5,7 @@
 
 Apesar de ser um animal muito famoso o panda gigante, ele é bastante tímido e raramente interage diretamente com humanos, embora seja frequentemente visitado por pesquisadores e entusiastas do mundo.
 
-## Correção sugerida
+## Correção sugerida pela API
 
 Embora ser um animal muito famoso, o panda gigante é bastante tímido e raramente interage diretamente com humanos, embora seja frequentemente visitado por pesquisadores e entusiastas do mundo.
 
